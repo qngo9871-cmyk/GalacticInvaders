@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001207555639A068E1A21D02 /* Explosion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FEDB4793ACB7068F926C876 /* Explosion.swift */; };
+		175C98914F67597EDC9A9D97 /* GalacticInvadersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2258EAA39A4DB195396107 /* GalacticInvadersApp.swift */; };
+		1944C4EF210939A324C39EAC /* HUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E74A7A808949F3D788B8570 /* HUD.swift */; };
+		234D565B025F3C69DBD4356F /* waveClear.wav in Resources */ = {isa = PBXBuildFile; fileRef = 53AF2F7A581E8236D632EE73 /* waveClear.wav */; };
+		238C2673619C01783725989E /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58267205786F0DC6AF91977 /* Player.swift */; };
+		2451F1130C298177914F220E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 475972ED5DDE73CD62737FF6 /* Assets.xcassets */; };
+		273D4F09DAF4BAE7C8304F92 /* SpriteLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4358B0497439809E7DF7E546 /* SpriteLoader.swift */; };
+		2CCBFA1244A1E393DCD4FF27 /* ThrusterEmitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2320771A6CEB1CFF6BD7C52E /* ThrusterEmitter.swift */; };
+		3A0A8D2DE47D524F12B8544F /* SoundName.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AB53F048CD3F4525C45BB4 /* SoundName.swift */; };
+		4734BC34B327278A4E74E7A7 /* HelpOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5428FA4999AD78F05D4EE436 /* HelpOverlay.swift */; };
+		57C61A04C8B7C85F9380970F /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F328BC57899455C74271CEE /* GameScene.swift */; };
+		5CF9848778CB4333BC148708 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9248D8EF165AD970C4CDABD4 /* Constants.swift */; };
+		63553E9C3918DD942C745920 /* playerHit.wav in Resources */ = {isa = PBXBuildFile; fileRef = EEAF2B62C021041739B1E0DC /* playerHit.wav */; };
+		68F0FCDE7B7E845FBC9FECBF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FCC210C0DEEDD79B280A408 /* ContentView.swift */; };
+		715545498E771F85CDFC4EA2 /* invaderKilled.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3897C864279AA306EEBCDBBD /* invaderKilled.wav */; };
+		794217DE69A767E0E313EF2D /* StarfieldNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB890EF49FD0602FB3F18A1B /* StarfieldNode.swift */; };
+		8E6D99ED88F897E7997F891E /* laserEnemy.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0DB0A4264D68087EA78B0F04 /* laserEnemy.wav */; };
+		A86CBBE0E2BC73145629616D /* FormationGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DC58904665851ADF51B6D3 /* FormationGrid.swift */; };
+		AA629F8554DE053A404B8A8F /* Bullet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E4CA6A59448729AEF49828 /* Bullet.swift */; };
+		AE4ABFD2BD4151797B3A3735 /* laserPlayer.wav in Resources */ = {isa = PBXBuildFile; fileRef = 98B482486ED882BABCE8DA00 /* laserPlayer.wav */; };
+		C041EFB399ED66E4AAB34DF7 /* DivePaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E4872C7829F34937404371F /* DivePaths.swift */; };
+		E2312AAA5B6EA3D13837442B /* GameManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F89C94EE0EDEEF93510F4E3C /* GameManager.swift */; };
+		E976403DA45DCFE44ACDE3AE /* Invader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7152EB39A3C5709315E2D3B /* Invader.swift */; };
+		F9B458A074CC050737564188 /* shipExplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5F9F2261E5602BBFDC07BCB1 /* shipExplosion.wav */; };
+		FDCDA54626E59A59B52352AE /* TitleScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 995BE1594CD4A95CCFB0136C /* TitleScene.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0DB0A4264D68087EA78B0F04 /* laserEnemy.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = laserEnemy.wav; sourceTree = "<group>"; };
+		0FEDB4793ACB7068F926C876 /* Explosion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Explosion.swift; sourceTree = "<group>"; };
+		16E4CA6A59448729AEF49828 /* Bullet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bullet.swift; sourceTree = "<group>"; };
+		1E74A7A808949F3D788B8570 /* HUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUD.swift; sourceTree = "<group>"; };
+		1FCC210C0DEEDD79B280A408 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2320771A6CEB1CFF6BD7C52E /* ThrusterEmitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThrusterEmitter.swift; sourceTree = "<group>"; };
+		23DA66271FF15F83C4831FED /* GalacticInvaders.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GalacticInvaders.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E4872C7829F34937404371F /* DivePaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DivePaths.swift; sourceTree = "<group>"; };
+		3897C864279AA306EEBCDBBD /* invaderKilled.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = invaderKilled.wav; sourceTree = "<group>"; };
+		4358B0497439809E7DF7E546 /* SpriteLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteLoader.swift; sourceTree = "<group>"; };
+		475972ED5DDE73CD62737FF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		52DC58904665851ADF51B6D3 /* FormationGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormationGrid.swift; sourceTree = "<group>"; };
+		53AF2F7A581E8236D632EE73 /* waveClear.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = waveClear.wav; sourceTree = "<group>"; };
+		5428FA4999AD78F05D4EE436 /* HelpOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpOverlay.swift; sourceTree = "<group>"; };
+		5F9F2261E5602BBFDC07BCB1 /* shipExplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shipExplosion.wav; sourceTree = "<group>"; };
+		8F328BC57899455C74271CEE /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		9248D8EF165AD970C4CDABD4 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		98B482486ED882BABCE8DA00 /* laserPlayer.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = laserPlayer.wav; sourceTree = "<group>"; };
+		995BE1594CD4A95CCFB0136C /* TitleScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleScene.swift; sourceTree = "<group>"; };
+		B7152EB39A3C5709315E2D3B /* Invader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Invader.swift; sourceTree = "<group>"; };
+		CB890EF49FD0602FB3F18A1B /* StarfieldNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarfieldNode.swift; sourceTree = "<group>"; };
+		DA2258EAA39A4DB195396107 /* GalacticInvadersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalacticInvadersApp.swift; sourceTree = "<group>"; };
+		E58267205786F0DC6AF91977 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		EEAF2B62C021041739B1E0DC /* playerHit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = playerHit.wav; sourceTree = "<group>"; };
+		F5AB53F048CD3F4525C45BB4 /* SoundName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundName.swift; sourceTree = "<group>"; };
+		F89C94EE0EDEEF93510F4E3C /* GameManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		19E2F4224B6CA6E5F5466D4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23DA66271FF15F83C4831FED /* GalacticInvaders.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2D7A039611C0B44B3DD32CA6 /* Formation */ = {
+			isa = PBXGroup;
+			children = (
+				52DC58904665851ADF51B6D3 /* FormationGrid.swift */,
+			);
+			path = Formation;
+			sourceTree = "<group>";
+		};
+		37A44502FD3A719CDF9BAC87 /* GalacticInvaders */ = {
+			isa = PBXGroup;
+			children = (
+				475972ED5DDE73CD62737FF6 /* Assets.xcassets */,
+				78927A703B435B04D05D58E4 /* App */,
+				43DEF9DF481BE316A96A46C2 /* Audio */,
+				AE85430320839ABEB828DEE9 /* Entities */,
+				2D7A039611C0B44B3DD32CA6 /* Formation */,
+				7CB50E6345BF8BA9A3BD1DA7 /* Scenes */,
+				9173F7301EB3BAFBDF1BBF9E /* Utils */,
+				745EB86CC9074E39BF192280 /* Views */,
+			);
+			path = GalacticInvaders;
+			sourceTree = "<group>";
+		};
+		43DEF9DF481BE316A96A46C2 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				3897C864279AA306EEBCDBBD /* invaderKilled.wav */,
+				0DB0A4264D68087EA78B0F04 /* laserEnemy.wav */,
+				98B482486ED882BABCE8DA00 /* laserPlayer.wav */,
+				EEAF2B62C021041739B1E0DC /* playerHit.wav */,
+				5F9F2261E5602BBFDC07BCB1 /* shipExplosion.wav */,
+				53AF2F7A581E8236D632EE73 /* waveClear.wav */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		745EB86CC9074E39BF192280 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1FCC210C0DEEDD79B280A408 /* ContentView.swift */,
+				5428FA4999AD78F05D4EE436 /* HelpOverlay.swift */,
+				1E74A7A808949F3D788B8570 /* HUD.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		78927A703B435B04D05D58E4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DA2258EAA39A4DB195396107 /* GalacticInvadersApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7CB50E6345BF8BA9A3BD1DA7 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				8F328BC57899455C74271CEE /* GameScene.swift */,
+				995BE1594CD4A95CCFB0136C /* TitleScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		9173F7301EB3BAFBDF1BBF9E /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				9248D8EF165AD970C4CDABD4 /* Constants.swift */,
+				2E4872C7829F34937404371F /* DivePaths.swift */,
+				F89C94EE0EDEEF93510F4E3C /* GameManager.swift */,
+				F5AB53F048CD3F4525C45BB4 /* SoundName.swift */,
+				4358B0497439809E7DF7E546 /* SpriteLoader.swift */,
+				CB890EF49FD0602FB3F18A1B /* StarfieldNode.swift */,
+				2320771A6CEB1CFF6BD7C52E /* ThrusterEmitter.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		AE560EAB94AABCB7538B09A8 = {
+			isa = PBXGroup;
+			children = (
+				37A44502FD3A719CDF9BAC87 /* GalacticInvaders */,
+				19E2F4224B6CA6E5F5466D4A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE85430320839ABEB828DEE9 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				16E4CA6A59448729AEF49828 /* Bullet.swift */,
+				0FEDB4793ACB7068F926C876 /* Explosion.swift */,
+				B7152EB39A3C5709315E2D3B /* Invader.swift */,
+				E58267205786F0DC6AF91977 /* Player.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		023529002D1F128D5B35AC9B /* GalacticInvaders */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C7BC0FCFA24C52F9202EFCE /* Build configuration list for PBXNativeTarget "GalacticInvaders" */;
+			buildPhases = (
+				44A33E570D62D08676DE9AC8 /* Sources */,
+				7B25B125009D1C76E29F8CC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GalacticInvaders;
+			packageProductDependencies = (
+			);
+			productName = GalacticInvaders;
+			productReference = 23DA66271FF15F83C4831FED /* GalacticInvaders.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A4009A383FE5B686EAA9ED67 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					023529002D1F128D5B35AC9B = {
+						DevelopmentTeam = SM99L22Q84;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5D389B5C0CAC4D353297BBA9 /* Build configuration list for PBXProject "GalacticInvaders" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AE560EAB94AABCB7538B09A8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 19E2F4224B6CA6E5F5466D4A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				023529002D1F128D5B35AC9B /* GalacticInvaders */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7B25B125009D1C76E29F8CC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2451F1130C298177914F220E /* Assets.xcassets in Resources */,
+				715545498E771F85CDFC4EA2 /* invaderKilled.wav in Resources */,
+				8E6D99ED88F897E7997F891E /* laserEnemy.wav in Resources */,
+				AE4ABFD2BD4151797B3A3735 /* laserPlayer.wav in Resources */,
+				63553E9C3918DD942C745920 /* playerHit.wav in Resources */,
+				F9B458A074CC050737564188 /* shipExplosion.wav in Resources */,
+				234D565B025F3C69DBD4356F /* waveClear.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		44A33E570D62D08676DE9AC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA629F8554DE053A404B8A8F /* Bullet.swift in Sources */,
+				5CF9848778CB4333BC148708 /* Constants.swift in Sources */,
+				68F0FCDE7B7E845FBC9FECBF /* ContentView.swift in Sources */,
+				C041EFB399ED66E4AAB34DF7 /* DivePaths.swift in Sources */,
+				001207555639A068E1A21D02 /* Explosion.swift in Sources */,
+				A86CBBE0E2BC73145629616D /* FormationGrid.swift in Sources */,
+				175C98914F67597EDC9A9D97 /* GalacticInvadersApp.swift in Sources */,
+				E2312AAA5B6EA3D13837442B /* GameManager.swift in Sources */,
+				57C61A04C8B7C85F9380970F /* GameScene.swift in Sources */,
+				1944C4EF210939A324C39EAC /* HUD.swift in Sources */,
+				4734BC34B327278A4E74E7A7 /* HelpOverlay.swift in Sources */,
+				E976403DA45DCFE44ACDE3AE /* Invader.swift in Sources */,
+				238C2673619C01783725989E /* Player.swift in Sources */,
+				3A0A8D2DE47D524F12B8544F /* SoundName.swift in Sources */,
+				273D4F09DAF4BAE7C8304F92 /* SpriteLoader.swift in Sources */,
+				794217DE69A767E0E313EF2D /* StarfieldNode.swift in Sources */,
+				2CCBFA1244A1E393DCD4FF27 /* ThrusterEmitter.swift in Sources */,
+				FDCDA54626E59A59B52352AE /* TitleScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0974339025006DA147EEB952 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SM99L22Q84;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		582369FD448AE05E56786C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quyenngo.galacticinvaders;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		64038155E7B8D7F073E53C54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SM99L22Q84;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		97A5DBA01451C7B094647C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quyenngo.galacticinvaders;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C7BC0FCFA24C52F9202EFCE /* Build configuration list for PBXNativeTarget "GalacticInvaders" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97A5DBA01451C7B094647C32 /* Debug */,
+				582369FD448AE05E56786C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5D389B5C0CAC4D353297BBA9 /* Build configuration list for PBXProject "GalacticInvaders" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64038155E7B8D7F073E53C54 /* Debug */,
+				0974339025006DA147EEB952 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A4009A383FE5B686EAA9ED67 /* Project object */;
+}
